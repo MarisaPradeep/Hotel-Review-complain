@@ -1,0 +1,8 @@
+1. Install Python 3.10+
+2. Open terminal in this folder
+3. Run: pip install -r requirements.txt
+4. Copy .env.example to .env and add your Groq API key
+5. Run: streamlit run app.py
+6. Upload data/hotel_reviews.csv or click Load sample dataset
+
+See README.md for full setup and deployment instructions.
